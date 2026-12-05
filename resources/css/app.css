@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@source '../js';
+@source not '../../storage';
+
+@theme {
+    --color-success: #15803d;
+    --color-on-success: #ffffff;
+    --color-success-container: #dcfce7;
+    --color-on-success-container: #14532d;
+    --color-warning: #b45309;
+    --color-on-warning: #ffffff;
+    --color-warning-container: #fef3c7;
+    --color-on-warning-container: #78350f;
+    --color-border-subtle: #e0e3e6;
+
+    --color-light-primary: #93000b;
+    --color-light-on-primary: #ffffff;
+    --color-light-primary-container: #b91c1c;
+    --color-light-secondary: #006398;
+    --color-light-on-secondary: #ffffff;
+    --color-light-tertiary: #00497f;
+    --color-light-error: #ba1a1a;
+    --color-light-error-container: #ffdad6;
+    --color-light-on-error-container: #93000a;
+    --color-light-surface: #f7f9fc;
+    --color-light-surface-container-lowest: #ffffff;
+    --color-light-surface-container-low: #f2f4f7;
+    --color-light-surface-container: #eceef1;
+    --color-light-on-surface: #191c1e;
+    --color-light-on-surface-variant: #5b403d;
+
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Spline Sans Mono', ui-monospace, monospace;
+}
+
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+}
